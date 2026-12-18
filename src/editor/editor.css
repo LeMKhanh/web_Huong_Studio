@@ -1,0 +1,223 @@
+.ed-on {
+  padding-bottom: 8rem;
+}
+.ed-pencil {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin: -0.4rem 0 -0.4rem 0.35rem;
+  vertical-align: middle;
+  border-radius: 50%;
+  background: #fff3c4;
+  color: #2b1418;
+  border: 1px solid #b98a3e;
+}
+.ed-pencil:hover {
+  background: #ffe38a;
+}
+.ed-empty {
+  font-style: italic;
+  opacity: 0.85;
+}
+.ed-image,
+.ed-button,
+.ed-tools button,
+.ed-add,
+.ed-bar button,
+.ed-bar a,
+.ed-form button,
+.ed-dialog button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  padding: 0.25rem 0.8rem;
+  border: 1px solid #b98a3e;
+  border-radius: 0.5rem;
+  background: #fff3c4;
+  color: #2b1418;
+  font: 600 1rem/1.2 'Be Vietnam Pro', sans-serif;
+}
+.ed-image {
+  margin-top: 0.4rem;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+}
+.ed-button {
+  margin-top: 0.4rem;
+  font-size: 0.875rem;
+}
+.ed-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.4rem;
+}
+.ed-tools button {
+  background: #fff;
+}
+.ed-add {
+  width: 100%;
+  margin-top: 1.25rem;
+  border-style: dashed;
+}
+.ed-on button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.ed-note {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border: 1px dashed #b98a3e;
+  overflow-wrap: anywhere;
+}
+.ed-note p {
+  padding-block: 0.4rem;
+}
+.ed-chip {
+  display: inline-block;
+  margin: 0.4rem 0.6rem 0.4rem 0;
+}
+.ed-form {
+  display: block;
+  width: 100%;
+}
+.ed-form textarea,
+.ed-form input,
+.ed-dialog input,
+.ed-dialog select {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.6rem;
+  border: 2px solid #1d5fa8;
+  border-radius: 0.4rem;
+  background: #fff;
+  color: #2b1418;
+  resize: none;
+}
+.ed-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+.ed-form .ed-row {
+  margin-top: 0.5rem;
+}
+.ed-error {
+  color: #a01010;
+  font: 600 1rem/1.4 'Be Vietnam Pro', sans-serif;
+}
+.ed-form .ed-error:not(:empty) {
+  margin-top: 0.4rem;
+  padding: 0.4rem 0.6rem;
+  background: #fff;
+}
+.ed-waiting {
+  display: grid;
+  min-height: 6rem;
+  height: 100%;
+  place-items: center;
+  padding: 0.5rem;
+  text-align: center;
+  font-size: 0.875rem;
+}
+.ed-bar {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 50;
+  padding: 0.6rem 1rem max(0.6rem, env(safe-area-inset-bottom));
+  background: #2b1418;
+  color: #fff;
+}
+.ed-bar .ed-row {
+  max-width: 72rem;
+  margin: 0 auto;
+}
+.ed-bar .ed-row > p {
+  flex: 1 1 12rem;
+  font-weight: 600;
+}
+.ed-bar button,
+.ed-bar a {
+  background: transparent;
+  color: #fff;
+  border-color: rgb(255 255 255 / 60%);
+}
+.ed-bar .ed-primary,
+.ed-form .ed-primary,
+.ed-dialog .ed-primary {
+  background: #1d6b3f;
+  border-color: #1d6b3f;
+  color: #fff;
+}
+.ed-dialog .ed-danger {
+  background: #a01010;
+  border-color: #a01010;
+  color: #fff;
+}
+.ed-notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 72rem;
+  margin: 0 auto 0.6rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 0.5rem;
+  background: #fff;
+  color: #2b1418;
+}
+.ed-notice span {
+  flex: 1 1 14rem;
+}
+.ed-notice[data-tone='error'] {
+  background: #ffe1e1;
+}
+.ed-notice[data-tone='ok'] {
+  background: #dcf5e4;
+}
+.ed-notice button,
+.ed-notice a {
+  background: #fff;
+  color: #2b1418;
+  border-color: #2b1418;
+}
+.ed-dialog {
+  width: min(30rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: 1.25rem;
+  overflow: auto;
+  background: #fff;
+  color: #2b1418;
+}
+.ed-dialog::backdrop {
+  background: rgb(43 20 24 / 60%);
+}
+.ed-dialog > p {
+  margin-bottom: 1rem;
+  font-size: 1.125rem;
+}
+.ed-fields {
+  display: grid;
+  gap: 0.9rem;
+}
+.ed-fields h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+.ed-preview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.ed-preview img {
+  height: 9rem;
+  max-width: 100%;
+  object-fit: contain;
+}

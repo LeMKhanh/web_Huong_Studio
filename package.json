@@ -1,0 +1,32 @@
+{
+  "name": "studio-huong",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "check": "astro check",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "test": "vitest run",
+    "demo": "node scripts/demo.ts"
+  },
+  "dependencies": {
+    "@astrojs/cloudflare": "^15.0.0",
+    "@fontsource/be-vietnam-pro": "^5.3.1",
+    "@fontsource/yeseva-one": "^5.3.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.2",
+    "tailwindcss": "^4.3.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "cf": "^1.1.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

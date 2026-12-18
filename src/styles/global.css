@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-paper: #ffffff;
+  --color-blush: #fbf0ef;
+  --color-blush-deep: #f3dfdf;
+  --color-line: #e6d2d2;
+  --color-ink: #2b1418;
+  --color-ink-soft: #6b4f53;
+  --color-lacquer: #a31d36;
+  --color-lacquer-deep: #7a1528;
+  --font-sans: 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-display: 'Yeseva One', 'Be Vietnam Pro', serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-paper font-sans text-base leading-relaxed text-ink;
+  }
+  button {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid #1d5fa8;
+    outline-offset: 2px;
+  }
+  .bg-lacquer-deep :focus-visible,
+  .bg-ink :focus-visible {
+    outline-color: #fff;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}

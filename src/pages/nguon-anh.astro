@@ -1,0 +1,32 @@
+---
+import credits from '../../public/placeholder/CREDITS.md?raw';
+import Layout from '../components/Layout.astro';
+
+const link = /\[(.+?)\]\((https:.+?)\)$/;
+const rows = credits
+  .split('\n')
+  .filter((line) => line.startsWith('| `'))
+  .map((line) => line.split(' | ').map((cell) => cell.replace(/^\| | \|$/g, '')))
+  .map(([, photo, author, license]) => ({ photo: photo!.match(link), author, license: license!.match(link) }));
+---
+
+<Layout title="Nguồn ảnh minh họa" noindex>
+  <main class="mx-auto max-w-3xl px-4 py-10">
+    <h1 class="font-display text-3xl">Nguồn ảnh minh họa</h1>
+    <p class="mt-4">
+      Những ảnh có nhãn "Ảnh minh họa" không phải do tiệm chụp. Ảnh lấy từ Wikimedia Commons, đã thu nhỏ để hiển thị trên trang.
+    </p>
+    <ul class="mt-6 divide-y divide-line">
+      {
+        rows.map((r) => (
+          <li class="py-3 break-words">
+            <a class="text-lacquer underline" href={r.photo?.[2]}>{r.photo?.[1]}</a>
+            <br />
+            {r.author}, <a class="underline" href={r.license?.[2]}>{r.license?.[1]}</a>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="mt-6"><a class="inline-flex min-h-11 items-center text-lacquer underline" href="/">Về trang chủ</a></p>
+  </main>
+</Layout>

@@ -1,0 +1,532 @@
+{
+  "seo": {
+    "title": "Studio Hường | Chụp ảnh cưới, ảnh thẻ lấy liền tại Bình Dương",
+    "description": "Chụp ảnh cưới, ảnh thẻ lấy liền, trang điểm cô dâu, cho thuê áo cưới, mâm quả và trang trí gia tiên. 1246 Đại lộ Bình Dương, phường Chánh Hiệp (Định Hòa, Thủ Dầu Một cũ)."
+  },
+  "brand": {
+    "name": "Studio Hường",
+    "tagline": "Ảnh cưới, ảnh thẻ, trang điểm và trang trí cưới hỏi",
+    "logo": {
+      "src": "",
+      "small": "",
+      "width": 0,
+      "height": 0,
+      "alt": "",
+      "sample": false
+    }
+  },
+  "labels": {
+    "call": "Gọi ngay",
+    "zalo": "Nhắn Zalo",
+    "directions": "Chỉ đường",
+    "contactPrice": "Liên hệ báo giá",
+    "sample": "Ảnh minh họa",
+    "noImage": "Ảnh đang cập nhật",
+    "choosePerson": "Bạn cần hỏi về dịch vụ nào?",
+    "all": "Tất cả",
+    "credits": "Nguồn ảnh minh họa",
+    "menu": "Menu",
+    "services": "Dịch vụ",
+    "about": "Giới thiệu",
+    "contact": "Liên hệ",
+    "person": "Phụ trách",
+    "address": "Địa chỉ",
+    "oldAddress": "Địa chỉ cũ",
+    "hours": "Giờ mở cửa",
+    "admin": "Quản trị"
+  },
+  "contact": {
+    "title": "Ghé tiệm hoặc gọi trước cho tiện",
+    "text": "Bạn cứ gọi hoặc nhắn Zalo đúng người phụ trách để được trả lời nhanh nhất.",
+    "address": "1246 Đại lộ Bình Dương, phường Chánh Hiệp, TP. Hồ Chí Minh",
+    "oldAddress": "1246 Đại lộ Bình Dương, phường Định Hòa, TP. Thủ Dầu Một, Bình Dương",
+    "hours": "7:00 đến 20:00",
+    "facebook": "",
+    "tiktok": "",
+    "maps": ""
+  },
+  "people": [
+    {
+      "id": "long",
+      "name": "Lê Thành Long",
+      "area": "Chụp ảnh",
+      "duties": "Chụp ảnh cưới, ảnh thẻ, hình gia đình, rửa hình, làm album và Photoshop.",
+      "phone": "0919243259",
+      "photo": {
+        "src": "/placeholder/nguoi-chup-anh.svg",
+        "small": "",
+        "width": 800,
+        "height": 800,
+        "alt": "Hình vẽ máy ảnh trên chân máy",
+        "sample": true
+      }
+    },
+    {
+      "id": "huong",
+      "name": "Nguyễn Thị Hường",
+      "area": "Trang điểm, trang phục, trang trí",
+      "duties": "Trang điểm cô dâu, cho thuê áo cưới, áo dài, áo vest, làm mâm quả và trang trí gia tiên.",
+      "phone": "0376152799",
+      "photo": {
+        "src": "/placeholder/nguoi-trang-diem.svg",
+        "small": "",
+        "width": 800,
+        "height": 800,
+        "alt": "Hình vẽ gương và cọ trang điểm",
+        "sample": true
+      }
+    }
+  ],
+  "hero": {
+    "title": "Ngày cưới của bạn, cả nhà mình cùng lo",
+    "text": "Chụp ảnh cưới, trang điểm cô dâu, áo cưới, mâm quả và gia tiên tại một tiệm trên Đại lộ Bình Dương. Cần ảnh thẻ, ghé chụp là có liền.",
+    "image": {
+      "src": "/placeholder/co-dau-ao-dai-do.webp",
+      "small": "/placeholder/co-dau-ao-dai-do-nho.webp",
+      "width": 1067,
+      "height": 1600,
+      "alt": "Cô dâu mặc áo dài đỏ, đội khăn đóng, ôm bó hoa",
+      "sample": true
+    }
+  },
+  "services": [
+    {
+      "id": "trong-tam",
+      "title": "Ảnh cưới và ảnh thẻ",
+      "text": "",
+      "person": "long",
+      "featured": true,
+      "items": [
+        {
+          "id": "anh-cuoi",
+          "name": "Chụp ảnh cưới",
+          "text": "Chụp tại tiệm hoặc ngoại cảnh. Bạn có thể đặt chung trang điểm và thuê áo cưới ngay tại tiệm.",
+          "priceMode": "contact",
+          "price": "",
+          "image": {
+            "src": "/placeholder/cap-doi-ngoai-canh.webp",
+            "small": "/placeholder/cap-doi-ngoai-canh-nho.webp",
+            "width": 1067,
+            "height": 1600,
+            "alt": "Cô dâu chú rể chụp ảnh cưới trên bãi đá ven biển",
+            "sample": true
+          }
+        },
+        {
+          "id": "anh-the",
+          "name": "Chụp ảnh thẻ, rửa ảnh thẻ lấy liền",
+          "text": "Chụp và rửa ngay tại tiệm, lấy liền.",
+          "priceMode": "contact",
+          "price": "",
+          "image": {
+            "src": "/placeholder/anh-the.svg",
+            "small": "",
+            "width": 800,
+            "height": 1000,
+            "alt": "Hình vẽ một tờ ảnh thẻ có đường cắt",
+            "sample": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "chup-anh",
+      "title": "Chụp ảnh và in ấn",
+      "text": "Từ hình gia đình đến tấm ảnh lớn đặt trước cổng tiệc.",
+      "person": "long",
+      "featured": false,
+      "items": [
+        {
+          "id": "anh-cong",
+          "name": "Ảnh cổng tiệc cưới",
+          "text": "Ảnh khổ lớn đặt ở cổng đón khách ngày cưới.",
+          "priceMode": "contact",
+          "price": "",
+          "image": {
+            "src": "/placeholder/loi-di-tiec-cuoi.webp",
+            "small": "/placeholder/loi-di-tiec-cuoi-nho.webp",
+            "width": 1600,
+            "height": 1068,
+            "alt": "Lối vào tiệc cưới trang trí hoa",
+            "sample": true
+          }
+        },
+        {
+          "id": "album",
+          "name": "Rửa hình, album ngoại cảnh",
+          "text": "Rửa hình và làm album từ bộ ảnh ngoại cảnh.",
+          "priceMode": "contact",
+          "price": "",
+          "image": {
+            "src": "/placeholder/cap-doi-ben-ho.webp",
+            "small": "/placeholder/cap-doi-ben-ho-nho.webp",
+            "width": 1600,
+            "height": 900,
+            "alt": "Cô dâu chú rể bên hồ nước",
+            "sample": true
+          }
+        },
+        {
+          "id": "gia-dinh",
+          "name": "Hình gia đình",
+          "text": "Chụp cả nhà nhân dịp lễ, Tết, sinh nhật hay họp mặt.",
+          "priceMode": "contact",
+          "price": "",
+          "image": {
+            "src": "/placeholder/gia-dinh-ben-ho.webp",
+            "small": "/placeholder/gia-dinh-ben-ho-nho.webp",
+            "width": 1600,
+            "height": 1064,
+            "alt": "Gia đình ba người đứng bên hồ",
+            "sample": true
+          }
+        },
+        {
+          "id": "di-choi",
+          "name": "Hình đi chơi, dã ngoại",
+          "text": "Chụp nhóm bạn, gia đình trong chuyến đi chơi.",
+          "priceMode": "contact",
+          "price": "",
+          "image": {
+            "src": "/placeholder/san-dinh.webp",
+            "small": "/placeholder/san-dinh-nho.webp",
+            "width": 1600,
+            "height": 1065,
+            "alt": "Người mặc áo dài đứng trước sân đình",
+            "sample": true
+          }
+        },
+        {
+          "id": "hinh-tho",
+          "name": "Hình thờ",
+          "text": "Chụp và rửa hình thờ theo yêu cầu.",
+          "priceMode": "contact",
+          "price": "",
+          "image": {
+            "src": "/placeholder/hinh-tho.svg",
+            "small": "",
+            "width": 800,
+            "height": 800,
+            "alt": "Hình vẽ khung ảnh trên bàn thờ",
+            "sample": true
+          }
+        },
+        {
+          "id": "photoshop",
+          "name": "Photoshop chuyên nghiệp",
+          "text": "Chỉnh sửa, ghép và làm đẹp ảnh theo yêu cầu.",
+          "priceMode": "contact",
+          "price": "",
+          "image": {
+            "src": "",
+            "small": "",
+            "width": 0,
+            "height": 0,
+            "alt": "",
+            "sample": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "trang-phuc",
+      "title": "Trang điểm và trang phục",
+      "text": "Cô dâu, chú rể và cả hai bên gia đình.",
+      "person": "huong",
+      "featured": false,
+      "items": [
+        {
+          "id": "co-dau",
+          "name": "Trang điểm cô dâu",
+          "text": "Trang điểm cho ngày cưới, đám hỏi và buổi chụp ảnh.",
+          "priceMode": "contact",
+          "price": "",
+          "image": {
+            "src": "/placeholder/trang-diem.webp",
+            "small": "/placeholder/trang-diem-nho.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": "Cô dâu đang được trang điểm",
+            "sample": true
+          }
+        },
+        {
+          "id": "ao-cuoi",
+          "name": "Cho thuê áo cưới",
+          "text": "Áo cưới cho ngày cưới và buổi chụp ảnh.",
+          "priceMode": "contact",
+          "price": "",
+          "image": {
+            "src": "/placeholder/vay-cuoi.webp",
+            "small": "/placeholder/vay-cuoi-nho.webp",
+            "width": 1600,
+            "height": 1200,
+            "alt": "Hai chiếc váy cưới màu đỏ và màu kem",
+            "sample": true
+          }
+        },
+        {
+          "id": "ao-dai-sui",
+          "name": "Cho thuê áo dài làm sui",
+          "text": "Áo dài cho cha mẹ hai bên trong ngày cưới.",
+          "priceMode": "contact",
+          "price": "",
+          "image": {
+            "src": "/placeholder/ao-dai-cap-doi.webp",
+            "small": "/placeholder/ao-dai-cap-doi-nho.webp",
+            "width": 1095,
+            "height": 1600,
+            "alt": "Hai người mặc áo dài vàng và đỏ",
+            "sample": true
+          }
+        },
+        {
+          "id": "ao-dai-qua",
+          "name": "Cho thuê áo dài bưng mâm quả",
+          "text": "Áo dài cho đội bưng quả.",
+          "priceMode": "contact",
+          "price": "",
+          "image": {
+            "src": "/placeholder/nhom-ao-dai.webp",
+            "small": "/placeholder/nhom-ao-dai-nho.webp",
+            "width": 1600,
+            "height": 1067,
+            "alt": "Nhóm bạn mặc áo dài nhiều màu trước cổng đình",
+            "sample": true
+          }
+        },
+        {
+          "id": "ao-vest",
+          "name": "Cho thuê áo vest",
+          "text": "Áo vest cho chú rể.",
+          "priceMode": "contact",
+          "price": "",
+          "image": {
+            "src": "/placeholder/ao-vest.webp",
+            "small": "/placeholder/ao-vest-nho.webp",
+            "width": 1600,
+            "height": 1063,
+            "alt": "Chú rể mặc áo vest cài hoa",
+            "sample": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "trang-tri",
+      "title": "Mâm quả và trang trí gia tiên",
+      "text": "Cho lễ cưới và đám hỏi tại nhà.",
+      "person": "huong",
+      "featured": false,
+      "items": [
+        {
+          "id": "mam-qua",
+          "name": "Làm mâm quả theo yêu cầu",
+          "text": "Bạn cho biết số mâm và lễ vật, tiệm chuẩn bị theo ý gia đình.",
+          "priceMode": "contact",
+          "price": "",
+          "image": {
+            "src": "/placeholder/mam-qua.webp",
+            "small": "/placeholder/mam-qua-nho.webp",
+            "width": 1200,
+            "height": 1600,
+            "alt": "Mâm quả trái cây kết hoa",
+            "sample": true
+          }
+        },
+        {
+          "id": "gia-tien",
+          "name": "Trang trí gia tiên",
+          "text": "Trang trí bàn thờ gia tiên cho tiệc cưới, đám hỏi.",
+          "priceMode": "contact",
+          "price": "",
+          "image": {
+            "src": "/placeholder/chu-hy.webp",
+            "small": "/placeholder/chu-hy-nho.webp",
+            "width": 1200,
+            "height": 1600,
+            "alt": "Chữ hỷ và hình cô dâu chú rể trang trí trên tường",
+            "sample": true
+          }
+        }
+      ]
+    }
+  ],
+  "gallery": {
+    "title": "Thư viện ảnh",
+    "text": "Bấm vào ảnh để xem lớn.",
+    "categories": [
+      {
+        "id": "cuoi",
+        "name": "Ảnh cưới"
+      },
+      {
+        "id": "trang-diem",
+        "name": "Trang điểm"
+      },
+      {
+        "id": "trang-phuc",
+        "name": "Trang phục"
+      },
+      {
+        "id": "trang-tri",
+        "name": "Mâm quả, gia tiên"
+      },
+      {
+        "id": "gia-dinh",
+        "name": "Gia đình, đi chơi"
+      }
+    ],
+    "items": [
+      {
+        "id": "g1",
+        "category": "cuoi",
+        "image": {
+          "src": "/placeholder/cap-doi-nha-kinh.webp",
+          "small": "/placeholder/cap-doi-nha-kinh-nho.webp",
+          "width": 1067,
+          "height": 1600,
+          "alt": "Cô dâu chú rể ôm nhau trong nhà kính",
+          "sample": true
+        }
+      },
+      {
+        "id": "g2",
+        "category": "trang-diem",
+        "image": {
+          "src": "/placeholder/co-dau-khan-dong.webp",
+          "small": "/placeholder/co-dau-khan-dong-nho.webp",
+          "width": 1156,
+          "height": 1600,
+          "alt": "Cô dâu đội khăn đóng đỏ mỉm cười",
+          "sample": true
+        }
+      },
+      {
+        "id": "g3",
+        "category": "trang-tri",
+        "image": {
+          "src": "/placeholder/trap-banh.webp",
+          "small": "/placeholder/trap-banh-nho.webp",
+          "width": 1200,
+          "height": 1600,
+          "alt": "Mâm quả bánh gói giấy xanh đỏ",
+          "sample": true
+        }
+      },
+      {
+        "id": "g4",
+        "category": "cuoi",
+        "image": {
+          "src": "/placeholder/co-dau-khan-voan.webp",
+          "small": "/placeholder/co-dau-khan-voan-nho.webp",
+          "width": 1600,
+          "height": 1067,
+          "alt": "Cô dâu cười, khăn voan bay trong gió",
+          "sample": true
+        }
+      },
+      {
+        "id": "g5",
+        "category": "trang-phuc",
+        "image": {
+          "src": "/placeholder/vay-cuoi.webp",
+          "small": "/placeholder/vay-cuoi-nho.webp",
+          "width": 1600,
+          "height": 1200,
+          "alt": "Hai chiếc váy cưới màu đỏ và màu kem",
+          "sample": true
+        }
+      },
+      {
+        "id": "g6",
+        "category": "cuoi",
+        "image": {
+          "src": "/placeholder/hoa-cuoi.webp",
+          "small": "/placeholder/hoa-cuoi-nho.webp",
+          "width": 1043,
+          "height": 1600,
+          "alt": "Cô dâu cầm bó hoa cưới",
+          "sample": true
+        }
+      },
+      {
+        "id": "g7",
+        "category": "trang-tri",
+        "image": {
+          "src": "/placeholder/mam-qua.webp",
+          "small": "/placeholder/mam-qua-nho.webp",
+          "width": 1200,
+          "height": 1600,
+          "alt": "Mâm quả trái cây kết hoa",
+          "sample": true
+        }
+      },
+      {
+        "id": "g8",
+        "category": "gia-dinh",
+        "image": {
+          "src": "/placeholder/gia-dinh-ben-ho.webp",
+          "small": "/placeholder/gia-dinh-ben-ho-nho.webp",
+          "width": 1600,
+          "height": 1064,
+          "alt": "Gia đình ba người đứng bên hồ",
+          "sample": true
+        }
+      },
+      {
+        "id": "g9",
+        "category": "trang-diem",
+        "image": {
+          "src": "/placeholder/co-trang-diem.webp",
+          "small": "/placeholder/co-trang-diem-nho.webp",
+          "width": 1600,
+          "height": 1067,
+          "alt": "Bảng phấn mắt và cọ trang điểm",
+          "sample": true
+        }
+      },
+      {
+        "id": "g10",
+        "category": "trang-phuc",
+        "image": {
+          "src": "/placeholder/ao-dai-cap-doi.webp",
+          "small": "/placeholder/ao-dai-cap-doi-nho.webp",
+          "width": 1095,
+          "height": 1600,
+          "alt": "Hai người mặc áo dài vàng và đỏ",
+          "sample": true
+        }
+      },
+      {
+        "id": "g11",
+        "category": "cuoi",
+        "image": {
+          "src": "/placeholder/cap-doi-ben-ho.webp",
+          "small": "/placeholder/cap-doi-ben-ho-nho.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "Cô dâu chú rể bên hồ nước",
+          "sample": true
+        }
+      },
+      {
+        "id": "g12",
+        "category": "gia-dinh",
+        "image": {
+          "src": "/placeholder/nhom-ao-dai.webp",
+          "small": "/placeholder/nhom-ao-dai-nho.webp",
+          "width": 1600,
+          "height": 1067,
+          "alt": "Nhóm bạn mặc áo dài nhiều màu trước cổng đình",
+          "sample": true
+        }
+      }
+    ]
+  },
+  "about": {
+    "title": "Tiệm nhà trên Đại lộ Bình Dương",
+    "text": "Studio Hường là tiệm gia đình. Long lo phần hình ảnh, Hường lo phần trang điểm, trang phục và trang trí.\nBạn chỉ cần gọi đúng người phụ trách, phần còn lại cứ để tiệm sắp xếp.",
+    "founded": "Mở cửa từ năm 1997"
+  }
+}

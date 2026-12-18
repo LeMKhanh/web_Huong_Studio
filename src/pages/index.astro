@@ -1,0 +1,30 @@
+---
+import data from '../../content/site.json';
+import Layout from '../components/Layout.astro';
+import { mapsUrl, renderPage } from '../components/page.ts';
+import { parseSite } from '../lib/content.ts';
+
+const site = parseSite(data);
+const image = site.hero.image.src;
+const business = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  name: site.brand.name,
+  description: site.seo.description,
+  address: { '@type': 'PostalAddress', streetAddress: site.contact.address, addressCountry: 'VN' },
+  telephone: site.people.map((p) => p.phone.replace(/^0/, '+84')),
+  hasMap: mapsUrl(site),
+  foundingDate: site.about.founded.match(/\b(19|20)\d{2}\b/)?.[0],
+  sameAs: [site.contact.facebook, site.contact.tiktok].filter(Boolean),
+  ...(Astro.site && { url: Astro.site.href, image: image && new URL(image, Astro.site).href }),
+};
+const jsonLd = JSON.stringify(business).replaceAll('<', '\\u003c');
+---
+
+<Layout title={site.seo.title} description={site.seo.description} image={image}>
+  <script slot="head" is:inline type="application/ld+json" set:html={jsonLd} />
+  <div id="trang" set:html={renderPage(site, { edit: false })} />
+  <script>
+    import '../lib/public.ts';
+  </script>
+</Layout>

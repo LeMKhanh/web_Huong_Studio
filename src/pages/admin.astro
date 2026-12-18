@@ -1,0 +1,50 @@
+---
+import Layout from '../components/Layout.astro';
+import { LOGO_SVG } from '../components/logo.ts';
+
+const input = 'mt-1 block min-h-12 w-full rounded-md border border-ink-soft bg-white px-3 text-ink';
+---
+
+<Layout title="Quản trị | Studio Hường" noindex>
+  <main class="grid min-h-svh place-items-center bg-blush p-4">
+    <div class="w-full max-w-sm bg-paper p-6 sm:p-8">
+      <a href="/" aria-label="Về trang chủ" class="inline-block" set:html={LOGO_SVG} />
+      <h1 class="mt-5 font-display text-2xl">Đăng nhập để sửa trang</h1>
+      <form class="mt-5 flex flex-col gap-4">
+        <label class="font-semibold">
+          Tên đăng nhập
+          <input class={input} name="username" autocomplete="username" autocapitalize="none" required />
+        </label>
+        <label class="font-semibold">
+          Mật khẩu
+          <input class={input} name="password" type="password" autocomplete="current-password" required />
+        </label>
+        <p role="alert" class="font-semibold text-lacquer empty:hidden"></p>
+        <button class="min-h-12 rounded-full bg-lacquer px-5 font-semibold text-white hover:bg-lacquer-deep disabled:opacity-60">
+          Đăng nhập
+        </button>
+      </form>
+      <p class="mt-4"><a class="inline-flex min-h-11 items-center text-lacquer underline" href="/">Về trang chủ</a></p>
+    </div>
+  </main>
+  <script>
+    import { RequestError, request } from '../editor/api.ts';
+
+    const form = document.querySelector('form')!;
+    const message = form.querySelector('[role="alert"]')!;
+    const button = form.querySelector('button')!;
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      message.textContent = '';
+      button.disabled = true;
+      try {
+        await request('login', JSON.stringify(Object.fromEntries(new FormData(form))));
+        location.href = '/';
+      } catch (error) {
+        message.textContent = error instanceof RequestError ? error.message : 'Chưa đăng nhập được. Thử lại nhé.';
+        button.disabled = false;
+      }
+    });
+  </script>
+</Layout>

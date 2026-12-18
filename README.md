@@ -82,14 +82,14 @@ npx cf auth login
 npx cf deploy --secrets-file .secrets
 ```
 
-3. Lệnh cuối in ra địa chỉ trang, dạng `https://studio-huong.TEN.workers.dev`. Mở thử và đăng nhập.
+3. Lệnh cuối in ra địa chỉ trang, dạng `https://web-huong-studio.TEN.workers.dev`. Mở thử và đăng nhập.
 4. Xóa file `.secrets` khi trang đã chạy.
 
 ### Bước 4. Cho trang tự cập nhật sau mỗi lần lưu
 
 Thiếu bước này thì nội dung vẫn lưu vào GitHub nhưng khách không thấy thay đổi.
 
-1. Vào [Cloudflare, Workers & Pages](https://dash.cloudflare.com/?to=/:account/workers-and-pages), chọn `studio-huong`.
+1. Vào [Cloudflare, Workers & Pages](https://dash.cloudflare.com/?to=/:account/workers-and-pages), chọn `web-huong-studio`.
 2. **Settings**, **Builds**, **Connect**, chọn GitHub và repo `studio-huong`.
 3. Điền:
    - **Git branch:** `main`
@@ -103,7 +103,7 @@ Sau này mua tên miền riêng thì thêm trong **Settings**, **Domains & Route
 
 ## Đổi mật khẩu
 
-1. Vào Cloudflare, **Workers & Pages**, chọn `studio-huong`, **Settings**, **Variables and Secrets**.
+1. Vào Cloudflare, **Workers & Pages**, chọn `web-huong-studio`, **Settings**, **Variables and Secrets**.
 2. Sửa `ADMIN_PASSWORD`, lưu và deploy.
 
 Đổi xong, mọi máy đang đăng nhập đều bị đăng xuất. Không cần sửa code.
